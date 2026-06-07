@@ -1,0 +1,2 @@
+STM32F10X_HD, USE_STDPERIPH_DRIVER
+当前该动态库适配正点原子战舰板，若有其他需求需重新编译

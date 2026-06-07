@@ -1,0 +1,31 @@
+HARDWARE库：
+	LED：LED初始化、LED端口控制宏
+FWLIB库：
+	stm32f10x.h：
+		GPIO_TypeDef：每个GPIO绑定的寄存器数值结构体（uint32_t）
+			CRL、CRH、IDR、ODR、BSRR、BRR、LCKR
+	stm32f10x_gpio.h：
+		GPIO_InitTypeDef：GPIO初始化信息
+			指定IO口：uint16_t GPIO_Pin
+			指定速度：GPIOSpeed_TypeDef GPIO_Speed
+			指定模式：GPIOMode_Typedef GPIO_Mode
+	stm32f10x_gpio.c：各类端口GPIO调控
+		初始化：
+			void GPIO_init(GPIO_TypeDef* 端口, GYPO_InitTypeDef* 端口信息);
+		输入电平读取：
+			uint8_t GPIO_ReadInputDataBit(GPIO_TypeDef* 端口, uint16_t GPIO_Pin);
+			uint8_t GPIO_ReadInputData(GPIO_TypeDef* 端口);
+		输出电平读取：
+			uint8_t GPIO_ReadOutputDataBit(GPIO_TypeDef* 端口, uint16_t GPIO_Pin);
+			uint8_t GPIO_ReadOutputData(GPIO_TypeDef* 端口);
+		设置输出电平：
+			void GPIO_SetBits(GPIO_TypeDef* 端口, uint16_t GPIO_Pin);
+				操作BSRR寄存器（低16位）
+			void GPIO_ResetBits(GPIO_TypeDef* 端口, uint16_t GPIO_Pin);
+				操作BRR寄存器
+			void GPIO_WriteBits(GPIO_TypeDef* 端口, uint16_t GPIO_Pin, BitAction 数值);
+			void GPIO_Write(GPIO_TypeDef* 端口, uint16_t 端口数值);
+
+
+	stm32f10x_usart.c：串口通信
+	stm32f10x_rcc.c：时钟激活

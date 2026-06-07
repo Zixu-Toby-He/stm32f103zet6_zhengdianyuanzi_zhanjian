@@ -1,0 +1,2 @@
+宏定义常量：STM32F10X_HD, USE_STDPERIPH_DRIVER
+因为目测运行更为简洁，模板2混合有部分寄存器版本的代码
