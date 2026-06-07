@@ -1,0 +1,6 @@
+# 工程
+.vscode
+*.uvguix.*
+*.uvgui.*
+Listings
+DebugConfig

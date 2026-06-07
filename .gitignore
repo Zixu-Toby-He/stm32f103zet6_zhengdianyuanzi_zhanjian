@@ -1,41 +1,36 @@
-# 工程
-.vscode
-*.uvguix.*
-*.uvgui.*
-Listings
-DebugConfig
+# C编译
 
-# Prerequisites
+# 依赖文件
 *.d
 
-# Object files
+# 目标文件
 *.o
 *.ko
 *.obj
 *.elf
 
-# Linker output
+# 链接器输出
 *.ilk
 *.map
 *.exp
 
-# Precompiled Headers
+# 预编译头文件
 *.gch
 *.pch
 
-# Libraries
+# 静态库文件（有些项目依赖*.lib才能完成编译）
 #*.lib
 *.a
 *.la
 *.lo
 
-# Shared objects (inc. Windows DLLs)
+# 动态库文件 (inc. Windows DLLs)
 *.dll
 *.so
 *.so.*
 *.dylib
 
-# Executables
+# 可执行文件
 *.exe
 *.out
 *.app
@@ -43,13 +38,13 @@ DebugConfig
 *.x86_64
 *.hex
 
-# Debug files
+# 调试文件
 *.dSYM/
 *.su
 *.idb
 *.pdb
 
-# Kernel Module Compile Results
+# 内核模块编译结果
 *.mod*
 *.cmd
 .tmp_versions/
